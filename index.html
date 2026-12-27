@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PB-HERS Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>PB-HERS</h1>
+    <p>Priority-Based Health Emergency Response System (simulator)</p>
+    <span class="badge">Educational demo, not a medical device</span>
+  </header>
+
+  <main>
+    <section class="cards">
+      <div class="card"><h3>Temperature</h3><p class="value" id="temp">--</p></div>
+      <div class="card"><h3>SpO2</h3><p class="value" id="spo2">--</p></div>
+      <div class="card"><h3>Heart Rate</h3><p class="value" id="hr">--</p></div>
+      <div class="card"><h3>ECG</h3><p class="value" id="ecg">--</p></div>
+    </section>
+
+    <section class="panel">
+      <h2>Trigger Alerts</h2>
+      <button id="btn-fall">Fall</button>
+      <button id="btn-spo2">Low SpO2</button>
+      <button id="btn-hr">Abnormal HR</button>
+      <button id="btn-fault">Sensor Fault</button>
+    </section>
+
+    <section class="panel">
+      <h2>Alert Queue</h2>
+      <p>Queue length: <span id="queue-len">0</span></p>
+      <div id="queue-list">Empty</div>
+      <button id="btn-process">Process next alert</button>
+    </section>
+
+    <section class="panel wide">
+      <h2>Task Timeline</h2>
+      <div id="timeline">Timeline will appear here (Day 9)</div>
+    </section>
+
+    <section class="panel wide">
+      <h2>Event Log</h2>
+      <div id="log">Waiting for events...</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
